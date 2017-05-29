@@ -1,6 +1,6 @@
-# Usage
+# Adding the plugin to your pom.xml
 
-Include the following depedency in your pom.xml
+Include the following dependency in your pom.xml
 
 ```
 <plugin>
@@ -10,7 +10,7 @@ Include the following depedency in your pom.xml
 </plugin>
 ```
 
-## Run configurations
+# Run configurations
 
 You have to specify the configuration-tag to set the RUN_MODE.
  
