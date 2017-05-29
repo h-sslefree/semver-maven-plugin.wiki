@@ -1,4 +1,4 @@
-# Goals
+The goals that can be executed are listed below:
 
 * **patch**
 
