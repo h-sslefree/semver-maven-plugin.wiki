@@ -29,6 +29,7 @@ The goals that use the **maven-release-plugin** are attached to RUNMODES:
 
 * RELEASE
 * RELEASE_BRANCH
+* RELEASE_BRANCH_RPM
 
 To run the goals please execute the following commands:
 
@@ -40,6 +41,7 @@ The goals that are **native** are attached to RUNMODES:
 
 * NATIVE
 * NATIVE_BRANCH
+* NATIVE_BRANCH_RPM
 
 To run the goals please execute the following commands:
 
