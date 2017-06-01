@@ -38,5 +38,3 @@ The goals that are **native** are attached to RUNMODES:
 * NATIVE
 * NATIVE_BRANCH
 * NATIVE_BRANCH_RPM
-  
-The **native**-method is developed in version: *3.0.0* to get rid of the dependency on the **maven-release-plugin**.
