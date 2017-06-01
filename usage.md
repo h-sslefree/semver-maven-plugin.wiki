@@ -20,7 +20,7 @@ You have to specify the configuration-tag to set the RUN_MODE.
   <artifactId>semver-maven-plugin</artifactId>
   <version>3.0.0</version>
   <configuration>
-    <runMode>RELEASE</runMode>
+    <runMode>NATIVE</runMode>
   </configuration>
 </plugin>
 ```
