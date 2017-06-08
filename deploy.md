@@ -14,6 +14,7 @@ Secondly you have to generate a new key. The following command will generate a n
 `gpg --gen-key`
 
 ### MAVEN-settings
+
 The MAVEN-settings are as followed. You have to add the content below to your **settings.xml**. The paraphrase has to match the phrase you entered when you generated your key with **gpg --gen-key**.
 
 ```
@@ -26,6 +27,18 @@ The MAVEN-settings are as followed. You have to add the content below to your **
         <gpg.passphrase>password</gpg.passphrase>
     </properties> 
 </profile>
+```
+
+You have to make the credentials to sonatype repository avaiable for the build. So have to add the following xml content to your **settings.xml**
+
+```
+<servers>
+    <server>
+        <id>ossrh</id>
+        <username>your_username</username>
+        <password>your_password</password>
+    </server>
+</servers>
 ```
 
 Then you can deploy the artifact with MAVEN. Execute the following command.
