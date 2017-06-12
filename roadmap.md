@@ -5,4 +5,4 @@
 
 # Version 4.0.0
 
-- remove deprecated goal: cleanup-git-tags
+- Remove deprecated goal: cleanup-git-tags
