@@ -1,7 +1,7 @@
-# Version 3.0.0
+# Version 3.5.0
 
-- Add NATIVE method implementation
-- Add NATIVE branch-method implementation
+- Add connecting to Windows GIT-credentials-manager
+- Refactor version-checks to VersionProvider
 
 # Version 4.0.0
 
