@@ -11,28 +11,36 @@ For Ubuntu do following command will install **gpg**
 
 Secondly you have to generate a new key. The following command will generate a new key.
 
-`gpg --gen-key`
+`gpg2 --gen-key`
+
+Then you have to export your own public key:
+
+`gpg2 --armor --output mypublic.key --export '#email_used_in_key_generation#'`
 
 When you have generated the key and entered the passphrase you have to upload the key to a keyserver.
 
 First list the available keys:
 
-`gpg --list-secret-keys`
+`gpg2 --list-secret-keys`
 
 ```
 #homedir#.gnupg/secring.gpg
 -----------------------------
-sec   2048R/3CD9B9B3 2017-06-08
+sec   2048R/#publickeyid# 2017-06-08
 uid                  #Name# #description# #email#
-ssb   2048R/F5E3FD49 2017-06-08
+ssb   2048R/#privatekeyid# 2017-06-08
 ```
 Then set the keyserver you want to send the public key to:
 
-`gpg --keyserver #keyserver#`
+`gpg2 --keyserver #keyserver# --send-keys 3CD9B9B3` 
+
+For example:
+
+`gpg2 --keyserver hkp://pool.sks-keyservers.net --send-key 3CD9B9B3`
 
 Finnaly you have to send the keys to the public key server:
 
-` gpg --send-keys 3CD9B9B3`
+
 
 
 ### MAVEN-settings
