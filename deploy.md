@@ -20,10 +20,10 @@ First list the available keys:
 `gpg --list-secret-keys`
 
 ```
-/home/sido/.gnupg/secring.gpg
+#homedir#.gnupg/secring.gpg
 -----------------------------
 sec   2048R/3CD9B9B3 2017-06-08
-uid                  Sido Haakma (semver-maven-plugin) <sido@haakma.org>
+uid                  #Name# #description# #email#
 ssb   2048R/F5E3FD49 2017-06-08
 ```
 Then set the keyserver you want to send the public key to:
@@ -57,8 +57,8 @@ You have to make the credentials to sonatype repository avaiable for the build. 
 <servers>
     <server>
         <id>ossrh</id>
-        <username>your_username</username>
-        <password>your_password</password>
+        <username>your_sonatype_username</username>
+        <password>your_sonatype_password</password>
     </server>
 </servers>
 ```
