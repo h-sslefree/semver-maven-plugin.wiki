@@ -13,10 +13,6 @@ Secondly you have to generate a new key. The following command will generate a n
 
 `gpg2 --gen-key`
 
-Then you have to export your own public key:
-
-`gpg2 --armor --output mypublic.key --export '#email_used_in_key_generation#'`
-
 When you have generated the key and entered the passphrase you have to upload the key to a keyserver.
 
 First list the available keys:
@@ -26,22 +22,23 @@ First list the available keys:
 ```
 #homedir#.gnupg/secring.gpg
 -----------------------------
-sec   2048R/#publickeyid# 2017-06-08
+sec   2048R/#public_key_id# 2017-06-08
 uid                  #Name# #description# #email#
-ssb   2048R/#privatekeyid# 2017-06-08
+ssb   2048R/#private_key_id# 2017-06-08
 ```
 Then set the keyserver you want to send the public key to:
 
-`gpg2 --keyserver #keyserver# --send-keys 3CD9B9B3` 
+`gpg2 --keyserver #keyserver# --send-keys #public_key_id#` 
 
 For example:
 
 `gpg2 --keyserver hkp://pool.sks-keyservers.net --send-key 3CD9B9B3`
 
-Finnaly you have to send the keys to the public key server:
+**Troubleshooting**
 
+Sometimes the port to the keyserver isn't open. Please open de port in the firewall; execute (in Ubuntu):
 
-
+`ufw allow 11371`
 
 ### MAVEN-settings
 
