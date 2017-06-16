@@ -1,4 +1,6 @@
-How to deploy the artifact to the Maven-Central
+How to deploy the artifact to the OSS Sonatype Opensource Repository.
+
+This repository will be synced with the Maven Central every 2 hours if your artifact has been validated by Sonatype.
 
 See: [Upload to Maven-Central](https://blog.idrsolutions.com/2015/06/how-to-upload-your-java-artifact-to-maven-central/)
 
