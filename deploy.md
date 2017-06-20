@@ -22,7 +22,7 @@ First list the available keys:
 `gpg2 --list-secret-keys`
 
 ```
-#homedir#.gnupg/secring.gpg
+#homedir#/.gnupg/secring.gpg
 -----------------------------
 sec   2048R/#public_key_id# 2017-06-08
 uid                  #Name# #description# #email#
