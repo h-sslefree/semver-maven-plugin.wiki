@@ -56,6 +56,11 @@ Then when you exported the keys you have to import them when the docker-containe
 * `gpg2 --import loopback ~/.m2/#name-of-key#-public.key`
 * `gpg2 --import --pinentry-mode loopback ~/.m2/#name-of-key#-private.key`
 
+Finally you have te set you gpg-confoguration on disk right. In de #user-homedir#/.gnupg/ there have to be 2 files with the following content:
+
+* gpg.conf --> pinentry-mode loopback
+* gpg-agent.conf --> allow-loopback-pinentry
+
 ### MAVEN-settings
 
 The MAVEN-settings are as followed. You have to add the content below to your **settings.xml**. The paraphrase has to match the phrase you entered when you generated your key with **gpg --gen-key**.
