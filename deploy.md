@@ -60,27 +60,18 @@ Then when you exported the keys you have to import them when the docker-containe
 
 The MAVEN-settings are as followed. You have to add the content below to your **settings.xml**. The paraphrase has to match the phrase you entered when you generated your key with **gpg --gen-key**.
 
-```
-<profile>
-    <id>sign</id>
-    activation>
-        <activeByDefault>true</activeByDefault>
-    </activation>
-    <properties>
-        <gpg.executable>gpg2</gpg.executable>
-        <gpg.passphrase>password</gpg.passphrase>
-    </properties> 
-</profile>
-```
-
-You have to make the credentials to sonatype repository avaiable for the build. So have to add the following xml content to your **settings.xml**
+You have to make the credentials to sonatype repository available for the build. So have to add the following xml content to your **settings.xml**
 
 ```
 <servers>
     <server>
+        <id>gpg.passphrase</id>
+        <passphrase>#gpg-passphrase#</passphrase>
+    </server>
+    <server>
         <id>ossrh</id>
-        <username>your_sonatype_username</username>
-        <password>your_sonatype_password</password>
+        <username>#your_sonatype_username#</username>
+        <password>#your_sonatype_password#</password>
     </server>
 </servers>
 ```
