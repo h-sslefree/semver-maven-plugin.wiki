@@ -15,6 +15,8 @@ Secondly you have to generate a new key. The following command will generate a n
 
 `gpg2 --gen-key`
 
+#### Upload keys to keyserver
+
 When you have generated the key and entered the passphrase you have to upload the key to a keyserver.
 
 First list the available keys:
@@ -42,6 +44,18 @@ Sometimes the port to the keyserver isn't open. Please open de port in the firew
 
 `ufw allow 11371`
 
+### Jenkins GPG configuration
+
+When you use a Jenkins-docker you have to export the keys to 2 key-files:
+
+* `gpg2 --export #name@domain.ext# > #name-of-key#-public.key`
+* `gpg2 --export-secret-key #name@domain.ext# > #name-of-key#-private.key`
+
+Then when you exported the keys you have to import them when the docker-container is running. Execute the commandś below:
+
+* `gpg2 --import loopback ~/.m2/#name-of-key#-public.key`
+* `gpg2 --import --pinentry-mode loopback ~/.m2/#name-of-key#-private.key`
+
 ### MAVEN-settings
 
 The MAVEN-settings are as followed. You have to add the content below to your **settings.xml**. The paraphrase has to match the phrase you entered when you generated your key with **gpg --gen-key**.
@@ -53,6 +67,7 @@ The MAVEN-settings are as followed. You have to add the content below to your **
         <activeByDefault>true</activeByDefault>
     </activation>
     <properties>
+        <gpg.executable>gpg2</gpg.executable>
         <gpg.passphrase>password</gpg.passphrase>
     </properties> 
 </profile>
