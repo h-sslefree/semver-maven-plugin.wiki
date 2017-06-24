@@ -38,13 +38,7 @@ For example:
 
 `gpg2 --keyserver hkp://pool.sks-keyservers.net --send-key 3CD9B9B3`
 
-**Troubleshooting**
-
-Sometimes the port to the keyserver isn't open. Please open de port in the firewall; execute (in Ubuntu):
-
-`ufw allow 11371`
-
-### Jenkins GPG configuration
+**Jenkins GPG-settings**
 
 When you use a Jenkins-docker you have to export the keys to 2 key-files:
 
@@ -60,6 +54,12 @@ Finally you have te set you gpg-confoguration on disk right. In de #user-homedir
 
 * gpg.conf --> pinentry-mode loopback
 * gpg-agent.conf --> allow-loopback-pinentry
+
+**Troubleshooting**
+
+Sometimes the port to the keyserver isn't open. Please open de port in the firewall; execute (in Ubuntu):
+
+`ufw allow 11371`
 
 ### MAVEN-settings
 
